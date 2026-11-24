@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>가위바위보 게임</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>✊ ✌️ ✋ 가위바위보</h1>
+
+    <!-- 점수판 -->
+    <div class="scoreboard">
+      <div class="score">
+        <span class="label">나</span>
+        <span id="player-score">0</span>
+      </div>
+      <div class="score">
+        <span class="label">무승부</span>
+        <span id="draw-score">0</span>
+      </div>
+      <div class="score">
+        <span class="label">컴퓨터</span>
+        <span id="computer-score">0</span>
+      </div>
+    </div>
+
+    <!-- 선택 결과 표시 -->
+    <div class="battle">
+      <div class="hand">
+        <p>나</p>
+        <div id="player-hand" class="emoji">❔</div>
+      </div>
+      <div class="vs">VS</div>
+      <div class="hand">
+        <p>컴퓨터</p>
+        <div id="computer-hand" class="emoji">❔</div>
+      </div>
+    </div>
+
+    <p id="result" class="result">아래에서 하나를 선택하세요!</p>
+
+    <!-- 선택 버튼 -->
+    <div class="choices">
+      <button class="choice" data-choice="scissors">✌️<span>가위</span></button>
+      <button class="choice" data-choice="rock">✊<span>바위</span></button>
+      <button class="choice" data-choice="paper">✋<span>보</span></button>
+    </div>
+
+    <button id="reset" class="reset">다시 시작</button>
+
+    <!-- 기록 -->
+    <h2>게임 기록</h2>
+    <ul id="history" class="history"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
