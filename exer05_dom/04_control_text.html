@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>문서 객체 글자 조작</title>
+    <script>
+        window.onload = function(){
+            let output = '';
+            for (let i = 0; i < 10; i++){
+                output += '<h1>Header - ' + i + '</h1>';
+            }
+
+           // document.body.textContent = output;
+             document.body.innerHTML = output;
+        };
+    </script>
+</head>
+<body>
+
+</body>
+</html>
